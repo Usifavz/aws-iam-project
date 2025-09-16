@@ -16,48 +16,6 @@ I also tested access using **AWS CLI** and **CloudShell**, and documented the re
 
 ---
 
-## Getting Started
-
-### Prerequisites
-- An **AWS Account** with permissions to create IAM users, groups, roles, and S3 buckets.  
-- **AWS CLI** installed on your local machine or VM.  
-- An **EC2 instance** with SSH access (key pair).  
-
-### Setup Instructions
-1. Clone this repository:
-   ```bash
-   git clone https://github.com/<your-username>/<your-repo-name>.git
-   cd <your-repo-name>
-````
-
-2. Configure AWS CLI with your IAM user credentials:
-
-   ```bash
-   aws configure
-   ```
-
-   Provide:
-
-   * AWS Access Key ID
-   * AWS Secret Access Key
-   * Default region name
-   * Output format (json)
-
-3. Verify your identity:
-
-   ```bash
-   aws sts get-caller-identity
-   ```
-
-4. Follow the documented steps in this README to:
-
-   * Create IAM users, groups, and policies
-   * Set up S3 buckets
-   * Attach IAM roles to EC2 instances
-   * Test access via CLI
-
----
-
 ## Tasks Completed
 
 1. Created IAM users and groups
@@ -132,6 +90,8 @@ Wrote a custom IAM policy that:
   ```
 * Verified the file was uploaded successfully to the bucket.
 
+
+
 ---
 
 ##  Challenges and Solutions
@@ -146,6 +106,8 @@ Wrote a custom IAM policy that:
   `studentuser-assignment-bucket123`.
 
 * **EC2 AccessDenied to S3** → Fixed by attaching a proper **ReadWrite policy** to the EC2 IAM role.
+
+
 
 ---
 
@@ -164,5 +126,5 @@ Wrote a custom IAM policy that:
 * Monitoring activity with **CloudTrail**.
 
 ## Conclusion
-This project improved my understanding of IAM, the principle of least privilege, and the shared responsibility model in AWS.
+This assignment improved my understanding of IAM, the principle of least privilege, and the shared responsibility model in AWS.
 >>>>>>> b7307b1 (Initial commit - AWS-IAM-PROJECT)
